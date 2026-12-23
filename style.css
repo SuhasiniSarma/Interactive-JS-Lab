@@ -1,0 +1,69 @@
+
+#runBtn,
+#clearBtn {
+    padding: 10px 20px;
+    margin-top: 15px;
+    margin-right: 10px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#runBtn:hover {
+    background-color: #1d4ed8;
+}
+#clearBtn {
+    background-color: #dc2626;
+}
+#clearBtn:hover {
+    background-color: #b91c1c;
+}
+
+#output {
+    width: 100%;
+    min-height: 100px;
+
+    margin-top: 15px;
+    padding: 15px;
+
+    background-color: #222;
+    color: lightgreen;
+
+    border-radius: 5px;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+#codeEditor {
+    width: 100%;
+    height: 220px;
+
+    padding: 15px;
+
+    background-color: #222;
+    color: white;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.6;
+
+    border: 1px solid #555;
+    border-radius: 5px;
+
+    resize: vertical;
+    outline: none;
+}
+
+#codeEditor:focus {
+    border-color: #2563eb;
+}
