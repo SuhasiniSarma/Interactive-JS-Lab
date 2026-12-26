@@ -1,4 +1,4 @@
-alert("Welcome to our JavaScript Learning Platform! You can even test your own code here.");
+/*alert("Welcome to our JavaScript Learning Platform! You can even test your own code here.");*/
 
 
 const startButton = document.getElementById("startBtn");
