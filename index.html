@@ -3,204 +3,361 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>JavaScript Learning Lab</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header class="navbar">
 <h2 class="logo">JS Learning Lab</h2>
 <nav>
 <a href="#home">Home</a>
 <a href="#variables">Variables</a>
+<a href="#functions">Functions</a>
+<a href="#events">Events</a>
+<a href="#event-handling">Event Handling</a>
+<a href="#popups">Popup Boxes</a>
+<a href="#practice">Practice</a>
 <a href="#college-canteen">Canteen</a>
 </nav>
 </header>
 
-
 <section id="home" class="hero">
-<h1>Learn JavaScript Step by Step</h1>
+<h1>Welcome to JavaScript Learning Lab</h1>
 <p>
-Understand JavaScript concepts through
-explanations and practical examples.
+Learn JavaScript concepts through simple examples
+and practical demonstrations.
 </p>
 
 <button id="startBtn">Start Learning</button>
 </section>
-
 <main id="variables">
+<h1>JavaScript Learning Topics</h1>
 <section class="lesson">
-<h1>JavaScript Variables</h1>
+<h2>1. JavaScript Variables</h2>
 
 <p>
-    Variables are containers used to store data.
-    They allow us to store information and reuse
-    it whenever required in a program.
-</p>
-
-<h2>Creating Variables</h2>
-
-<p>
-    In JavaScript, we can declare variables
-    using three keywords:
-</p>
-
-<ul>
-    <li>var</li>
-    <li>let</li>
-    <li>const</li>
-</ul>
-
-<h2>Variable Declaration Syntax</h2>
-
-<pre>
-let variableName = value;
-</pre>
-
-<p>
-    Here, the keyword declares the variable,
-    the variable name identifies it, and the
-    value is the data stored in it.
+    Variables are used to store data in JavaScript.
+    JavaScript provides three keywords to declare variables:
+    var, let and const.
 </p>
 
 </section>
 
-
-<!-- VAR Lesson -->
-
 <section id="var" class="lesson">
-<h1>1. var Keyword</h1>
+
+<h2>var Keyword</h2>
 <p>
-    The var keyword is used to declare a variable
-    in JavaScript. We can redeclare it and
-    change its value.
+    The var keyword is used to declare variables.
+    It can be redeclared and updated.
 </p>
-
-<h2>Syntax</h2>
-
-<pre>
-var variableName = value;
-</pre>
-
-<h2>Example</h2>
 
 <pre>
 var studentName = "Suhasini";
-var age = 19;
-
 console.log(studentName);
-console.log(age);
-</pre>
-
-<h2>Output</h2>
-
-<pre>
-Suhasini
-19
 </pre>
 
 </section>
-
-
-<!-- LET Lesson -->
 
 <section id="let" class="lesson">
 
-<h1>2. let Keyword</h1>
+<h2>let Keyword</h2>
 
 <p>
     The let keyword is used to declare variables
-    whose values can be changed later.
-    It cannot be redeclared in the same scope.
+    that can be updated but cannot be redeclared
+    in the same scope.
 </p>
 
-<h2>Syntax</h2>
-
 <pre>
-let variableName = value;
-</pre>
-
-<h2>Example</h2>
-
-<pre>
-let age = 18;
-age = 19;
+let age = 19;
+age = 20;
 
 console.log(age);
 </pre>
 
-<h2>Output</h2>
-
-<pre>
-19
-</pre>
-
 </section>
 
-
-<!-- CONST Lesson -->
-
 <section id="const" class="lesson">
-<h1>3. const Keyword</h1>
+
+<h2>const Keyword</h2>
 
 <p>
     The const keyword is used to declare variables
     whose values cannot be reassigned.
-    It must be initialized during declaration.
 </p>
 
-<h2>Syntax</h2>
-
 <pre>
-const variableName = value;
-</pre>
-
-<h2>Example</h2>
-<pre>
-const college = "RGUKT";
+const college = "RGUKT Nuzvid";
 console.log(college);
-</pre>
-
-<h2>Output</h2>
-
-<pre>
-RGUKT
 </pre>
 
 </section>
 
-
-<section id="practice" class="editor-section">
-<h1>Practice JavaScript</h1>
-
+<section id="functions" class="lesson">
+<h2>2. JavaScript Functions</h2>
 <p>
-    Write your JavaScript code below and click
-    Run Code to see the output.
+    A function is a block of code designed to perform a particular task. 
 </p>
 
-<textarea
-    id="codeEditor"
-    placeholder="Write your JavaScript code here...">var name = "Suhasini";
-var age = 19;
-let marks = 90;
-marks = 95;
+<h3>Function Declaration</h3>
 
-const college = "RGUKT";
+<p>
+    A function declared using the <b>function</b> keyword.
+</p>
 
+<pre>
+function greet() {
+console.log("Hello Students");
+}
+
+greet();
+</pre>
+
+
+<h3>Arrow Function</h3>
+
+<p>
+    An arrow function is a shorter way of writing a function using the arrow symbol.
+</p>
+
+<pre>
+const multiply = (a, b) => {
+return a * b;
+};
+
+console.log(multiply(5, 4));
+</pre>
+
+
+<h3>Anonymous Function</h3>
+
+<p>
+    A function without a name is called an anonymous function.
+</p>
+
+<pre>
+setTimeout(function() {
+console.log("Hello!");
+}, 1000);
+</pre>
+
+
+<h3>IIFE Function</h3>
+
+<p>
+    IIFE stands for Immediately Invoked Function Expression.
+    It executes immediately after it is created.
+</p>
+
+<pre>
+(function() {console.log("I execute immediately");
+})();
+</pre>
+
+</section>
+<section id="events" class="lesson">
+<h2>3. JavaScript Events</h2>
+<p>
+    Events are actions or occurrences that happen
+    in the browser, such as clicking a button,
+    moving the mouse or typing on the keyboard.
+</p>
+
+<h3>Click Event</h3>
+
+<p>It occurs when the user clicks an element.
+</p>
+
+<pre>
+button.addEventListener("click", function() {
+console.log("Button clicked");
+});
+</pre>
+
+<h3>Mouseover Event</h3>
+
+<p>
+    It occurs when the mouse pointer moves over an element.
+</p>
+
+<pre>
+box.addEventListener("mouseover", function() {
+console.log("Mouse moved over the box");
+});
+</pre>
+
+
+<h3>Keyboard Event</h3>
+
+<p>
+    It occurs when the user presses a keyboard key.
+</p>
+
+<pre>
+document.addEventListener("keydown", function() {
+console.log("A key was pressed");
+});
+</pre>
+</section>
+
+
+<!-- EVENT HANDLING -->
+<section id="event-handling" class="lesson">
+
+<h2>4. JavaScript Event Handling</h2>
+
+<p>
+    Event handling is the process of writing JavaScript
+    code to respond to events.
+</p>
+
+<h3>Inline Event Handling</h3>
+
+<p>
+    JavaScript code is written directly inside
+    an HTML event attribute.
+</p>
+
+<pre>
+<button onclick="alert('Hello')">Click Me</button>
+</pre>
+
+
+<h3>DOM Property</h3>
+
+<p>
+    An event handler is assigned directly to an
+    element property.
+</p>
+
+<pre>
+button.onclick = function(){
+console.log("Button clicked");
+};
+</pre>
+
+
+<h3>addEventListener()</h3>
+
+<p>
+    It attaches an event handler to an element.
+</p>
+
+<pre>
+button.addEventListener("click", function() {
+console.log("Event handled");
+});
+</pre>
+
+
+<h3>removeEventListener()</h3>
+
+<p>
+    It removes an event handler that was previously added.
+</p>
+
+<pre>
+function showMessage(){
+console.log("Hello");
+}
+button.addEventListener("click", showMessage);
+button.removeEventListener("click", showMessage);
+</pre>
+
+
+<h3>Programmatic Click</h3>
+<p>
+    The click() method is used to trigger a click
+    event through JavaScript.
+</p>
+
+<pre>
+button.click();
+</pre>
+
+
+<h3>Custom Event</h3>
+<p>
+    A custom event is an event created by the
+    programmer.
+</p>
+
+<pre>
+const myEvent = new CustomEvent("welcome");
+document.addEventListener("welcome", function(){
+console.log("Custom event triggered");
+});
+
+document.dispatchEvent(myEvent);
+</pre>
+</section>
+
+<section id="popups" class="lesson">
+<h2>5. JavaScript Popup Boxes</h2>
+
+<p>
+    JavaScript provides popup boxes to display messages
+    and receive information from users.
+</p>
+
+<h3>Alert Box</h3>
+<p>
+    The alert() method displays a message with an OK button.
+</p>
+
+<pre>
+alert("Welcome to JavaScript");
+</pre>
+
+
+<h3>Confirm Box</h3>
+<p>
+    The confirm() method displays OK and Cancel buttons.
+</p>
+
+<pre>
+let result = confirm("Do you want to continue?");
+console.log(result);
+</pre>
+
+
+<h3>Prompt Box</h3>
+<p>
+    The prompt() method asks the user to enter information.
+</p>
+
+<pre>
+let name = prompt("Enter your name");
 console.log(name);
-console.log(age);
-console.log(marks);
-console.log(college);</textarea>
+</pre>
 
+</section>
+
+<section id="practice" class="editor-section">
+
+<h2>JavaScript Code Editor</h2>
+
+<p>
+    Write or paste any JavaScript example from the
+    above topics and click Run Code to see its output.
+</p>
+
+<textarea id="codeEditor"
+    placeholder="Write your JavaScript code here..."></textarea>
 
 <div class="editor-buttons">
     <button id="runBtn">Run Code</button>
     <button id="clearBtn">Clear</button>
 </div>
 
-
-<h2>Output Console</h2>
+<h3>Output Console</h3>
 <pre id="output">Your output will appear here...</pre>
 </section>
 

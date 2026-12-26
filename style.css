@@ -1,74 +1,4 @@
 
-#runBtn,
-#clearBtn {
-    padding: 10px 20px;
-    margin-top: 15px;
-    margin-right: 10px;
-
-    background-color: #2563eb;
-    color: white;
-
-    border: none;
-    border-radius: 5px;
-
-    cursor: pointer;
-    font-size: 15px;
-}
-
-#runBtn:hover {
-    background-color: #1d4ed8;
-}
-#clearBtn {
-    background-color: #dc2626;
-}
-#clearBtn:hover {
-    background-color: #b91c1c;
-}
-
-#output {
-    width: 100%;
-    min-height: 100px;
-
-    margin-top: 15px;
-    padding: 15px;
-
-    background-color: #222;
-    color: lightgreen;
-
-    border-radius: 5px;
-
-    font-family: Consolas, monospace;
-    font-size: 15px;
-
-    white-space: pre-wrap;
-    overflow-x: auto;
-}
-
-#codeEditor {
-    width: 100%;
-    height: 220px;
-
-    padding: 15px;
-
-    background-color: #222;
-    color: white;
-
-    font-family: Consolas, monospace;
-    font-size: 15px;
-    line-height: 1.6;
-
-    border: 1px solid #555;
-    border-radius: 5px;
-
-    resize: vertical;
-    outline: none;
-}
-
-#codeEditor:focus {
-    border-color: #2563eb;
-}
-
-
 
 #college-canteen{
     padding:50px;
@@ -155,6 +85,109 @@ gap:25px;
 }
 
 
+#variables {
+    padding: 30px;
+    background-color: #f5f7fa;
+}
+
+.lesson {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.lesson h1 {
+    color: #263b59;
+}
+
+.lesson h2 {
+    color: #345b85;
+}
+
+.lesson p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.lesson pre {
+    background-color: #222;
+    color: #00ff99;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.editor-section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+#codeEditor {
+    width: 100%;
+    height: 200px;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+    font-size: 15px;
+    font-family: monospace;
+    border-radius: 6px;
+}
+
+.editor-buttons button {
+    padding: 10px 20px;
+    margin: 10px 5px 10px 0;
+    background-color: #345b85;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.editor-buttons button:hover {
+    background-color: #263b59;
+}
+
+#output {
+    background-color: #222;
+    color: #00ff99;
+    padding: 15px;
+    min-height: 80px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
 
 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #263b59;
+    padding: 15px 30px;
+}
 
+
+.logo {
+    color: white;
+    margin: 0;
+}
+
+
+.navbar nav {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar nav a:hover {
+    color: #00ff99;
+}
