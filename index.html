@@ -3,79 +3,66 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>JavaScript Learning Lab</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header class="navbar">
-
 <h2 class="logo">JS Learning Lab</h2>
-
 <nav>
-    <a href="#home">Home</a>
-    <a href="#variables">Variables</a>
-    <a href="#college-canteen">Canteen</a>
+<a href="#home">Home</a>
+<a href="#variables">Variables</a>
+<a href="#college-canteen">Canteen</a>
 </nav>
-
 </header>
+
 
 <section id="home" class="hero">
 <h1>Learn JavaScript Step by Step</h1>
-
 <p>
-    Understand JavaScript concepts through
-    explanations and practical examples.
+Understand JavaScript concepts through
+explanations and practical examples.
 </p>
+
 <button id="startBtn">Start Learning</button>
 </section>
 
-
-<!-- Main Content -->
-
 <main id="variables">
-
-<!-- Variables Introduction -->
-
 <section class="lesson">
+<h1>JavaScript Variables</h1>
 
-    <h1>JavaScript Variables</h1>
+<p>
+    Variables are containers used to store data.
+    They allow us to store information and reuse
+    it whenever required in a program.
+</p>
 
-    <p>
-        Variables are containers used to store data.
-        They allow us to store information and reuse
-        it whenever required in a program.
-    </p>
+<h2>Creating Variables</h2>
 
-    <h2>Creating Variables</h2>
+<p>
+    In JavaScript, we can declare variables
+    using three keywords:
+</p>
 
-    <p>
-        In JavaScript, we can declare variables
-        using three keywords:
-    </p>
+<ul>
+    <li>var</li>
+    <li>let</li>
+    <li>const</li>
+</ul>
 
-    <ul>
-        <li>var</li>
-        <li>let</li>
-        <li>const</li>
-    </ul>
+<h2>Variable Declaration Syntax</h2>
 
-    <h2>Variable Declaration Syntax</h2>
-
-    <pre>
+<pre>
 let variableName = value;
-    </pre>
+</pre>
 
-    <p>
-        Here, the keyword declares the variable,
-        the variable name identifies it, and the
-        value is the data stored in it.
-    </p>
+<p>
+    Here, the keyword declares the variable,
+    the variable name identifies it, and the
+    value is the data stored in it.
+</p>
 
 </section>
 
@@ -83,69 +70,141 @@ let variableName = value;
 <!-- VAR Lesson -->
 
 <section id="var" class="lesson">
+<h1>1. var Keyword</h1>
+<p>
+    The var keyword is used to declare a variable
+    in JavaScript. We can redeclare it and
+    change its value.
+</p>
 
-    <h1>1. var Keyword</h1>
+<h2>Syntax</h2>
 
-    <p>
-        The var keyword is used to declare a variable
-        in JavaScript. We can redeclare it and
-        change its value.
-    </p>
-
-    <h2>Syntax</h2>
-
-    <pre>
+<pre>
 var variableName = value;
-    </pre>
+</pre>
 
-    <h2>Example</h2>
+<h2>Example</h2>
 
-    <pre>
+<pre>
 var studentName = "Suhasini";
 var age = 19;
 
 console.log(studentName);
 console.log(age);
-    </pre>
+</pre>
 
-    <h2>Output</h2>
+<h2>Output</h2>
 
-    <pre>
+<pre>
 Suhasini
 19
-    </pre>
+</pre>
+
+</section>
+
+
+<!-- LET Lesson -->
+
+<section id="let" class="lesson">
+
+<h1>2. let Keyword</h1>
+
+<p>
+    The let keyword is used to declare variables
+    whose values can be changed later.
+    It cannot be redeclared in the same scope.
+</p>
+
+<h2>Syntax</h2>
+
+<pre>
+let variableName = value;
+</pre>
+
+<h2>Example</h2>
+
+<pre>
+let age = 18;
+age = 19;
+
+console.log(age);
+</pre>
+
+<h2>Output</h2>
+
+<pre>
+19
+</pre>
+
+</section>
+
+
+<!-- CONST Lesson -->
+
+<section id="const" class="lesson">
+<h1>3. const Keyword</h1>
+
+<p>
+    The const keyword is used to declare variables
+    whose values cannot be reassigned.
+    It must be initialized during declaration.
+</p>
+
+<h2>Syntax</h2>
+
+<pre>
+const variableName = value;
+</pre>
+
+<h2>Example</h2>
+<pre>
+const college = "RGUKT";
+console.log(college);
+</pre>
+
+<h2>Output</h2>
+
+<pre>
+RGUKT
+</pre>
 
 </section>
 
 
 <section id="practice" class="editor-section">
+<h1>Practice JavaScript</h1>
 
-    <textarea
-        id="codeEditor"
-        placeholder="Write your JavaScript code here...">
-var name = "Suhasini";
+<p>
+    Write your JavaScript code below and click
+    Run Code to see the output.
+</p>
+
+<textarea
+    id="codeEditor"
+    placeholder="Write your JavaScript code here...">var name = "Suhasini";
 var age = 19;
+let marks = 90;
+marks = 95;
+
+const college = "RGUKT";
 
 console.log(name);
-console.log(age);</textarea>
+console.log(age);
+console.log(marks);
+console.log(college);</textarea>
 
 
-    <div class="editor-buttons">
-
-        <button id="runBtn">Run Code</button>
-
-        <button id="clearBtn">Clear</button>
-
-    </div>
+<div class="editor-buttons">
+    <button id="runBtn">Run Code</button>
+    <button id="clearBtn">Clear</button>
+</div>
 
 
-    <h2>Output Console</h2>
-
-    <pre id="output">Your output will appear here...</pre>
-
+<h2>Output Console</h2>
+<pre id="output">Your output will appear here...</pre>
 </section>
 
-    
+
 <section id="college-canteen">
 <h1>Campus Canteen</h1>
 <p>Order your favourite food!</p>
