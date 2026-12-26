@@ -9,125 +9,120 @@
     <title>JavaScript Learning Lab</title>
 
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-</div>
-    <header class="navbar">
+<header class="navbar">
 
-        <h2 class="logo">JS Learning Lab</h2>
+<h2 class="logo">JS Learning Lab</h2>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#variables">Variables</a>
-            <a href="#college-canteen">Canteen</a>
-        </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#variables">Variables</a>
+    <a href="#college-canteen">Canteen</a>
+</nav>
 
-    </header>
+</header>
 
-    <section id="home" class="hero">
+<section id="home" class="hero">
+<h1>Learn JavaScript Step by Step</h1>
 
-        <h1>Learn JavaScript Step by Step</h1>
-
-        <p>
-            Understand JavaScript concepts through
-            explanations and practical examples.
-        </p>
-
-        <button id="startBtn">Start Learning</button>
-
-    </section>
+<p>
+    Understand JavaScript concepts through
+    explanations and practical examples.
+</p>
+<button id="startBtn">Start Learning</button>
+</section>
 
 
-    <!-- Main Content -->
+<!-- Main Content -->
 
-    <main id="variables">
+<main id="variables">
 
-        <!-- Variables Introduction -->
+<!-- Variables Introduction -->
 
-        <section class="lesson">
+<section class="lesson">
 
-            <h1>JavaScript Variables</h1>
+    <h1>JavaScript Variables</h1>
 
-            <p>
-                Variables are containers used to store data.
-                They allow us to store information and reuse
-                it whenever required in a program.
-            </p>
+    <p>
+        Variables are containers used to store data.
+        They allow us to store information and reuse
+        it whenever required in a program.
+    </p>
 
-            <h2>Creating Variables</h2>
+    <h2>Creating Variables</h2>
 
-            <p>
-                In JavaScript, we can declare variables
-                using three keywords:
-            </p>
+    <p>
+        In JavaScript, we can declare variables
+        using three keywords:
+    </p>
 
-            <ul>
-                <li>var</li>
-                <li>let</li>
-                <li>const</li>
-            </ul>
+    <ul>
+        <li>var</li>
+        <li>let</li>
+        <li>const</li>
+    </ul>
 
-            <h2>Variable Declaration Syntax</h2>
+    <h2>Variable Declaration Syntax</h2>
 
-            <pre>
+    <pre>
 let variableName = value;
-            </pre>
+    </pre>
 
-            <p>
-                Here, the keyword declares the variable,
-                the variable name identifies it, and the
-                value is the data stored in it.
-            </p>
+    <p>
+        Here, the keyword declares the variable,
+        the variable name identifies it, and the
+        value is the data stored in it.
+    </p>
 
-        </section>
+</section>
 
 
-        <!-- VAR Lesson -->
+<!-- VAR Lesson -->
 
-        <section id="var" class="lesson">
+<section id="var" class="lesson">
 
-            <h1>1. var Keyword</h1>
+    <h1>1. var Keyword</h1>
 
-            <p>
-                The var keyword is used to declare a variable
-                in JavaScript. We can redeclare it and
-                change its value.
-            </p>
+    <p>
+        The var keyword is used to declare a variable
+        in JavaScript. We can redeclare it and
+        change its value.
+    </p>
 
-            <h2>Syntax</h2>
+    <h2>Syntax</h2>
 
-            <pre>
+    <pre>
 var variableName = value;
-            </pre>
+    </pre>
 
-            <h2>Example</h2>
+    <h2>Example</h2>
 
-            <pre>
+    <pre>
 var studentName = "Suhasini";
 var age = 19;
 
 console.log(studentName);
 console.log(age);
-            </pre>
+    </pre>
 
-            <h2>Output</h2>
+    <h2>Output</h2>
 
-            <pre>
+    <pre>
 Suhasini
 19
-            </pre>
+    </pre>
 
-        </section>
+</section>
 
 
-        <section id="practice" class="editor-section">
+<section id="practice" class="editor-section">
 
-            <textarea
-                id="codeEditor"
-                placeholder="Write your JavaScript code here...">
+    <textarea
+        id="codeEditor"
+        placeholder="Write your JavaScript code here...">
 var name = "Suhasini";
 var age = 19;
 
@@ -135,86 +130,97 @@ console.log(name);
 console.log(age);</textarea>
 
 
-            <div class="editor-buttons">
+    <div class="editor-buttons">
 
-                <button id="runBtn">Run Code</button>
+        <button id="runBtn">Run Code</button>
 
-                <button id="clearBtn">Clear</button>
+        <button id="clearBtn">Clear</button>
 
-            </div>
-
-
-            <h2>Output Console</h2>
-
-            <pre id="output">Your output will appear here...</pre>
-
-        </section>
-
-         
-        <section id="college-canteen">
-        <h1>Campus Canteen</h1>
-        <p>Order your favourite food!</p>
-         <h2>Our Menu</h2>
-         <div class="menu">
-            <!--Masala Dosa-->
-            <div class="food-item">
-                <img src="Food-itemImages\MasalaDosa.jpg" alt="Masala-dosa image">
-                <h3>Masala Dosa</h3>
-                <p>Price: ₹30</p>
-                <button class="order-btn" data-name="Masala Dosa" data-price="₹30">Add to Cart</button>
-            </div>
-            <div class="food-item">
-             <!--Veg Manchuria-->
-             <img src="Food-itemImages\VegManchuria.avif" alt="Veg Manchuria image">
-             <h3>Veg Manchuria</h3>
-             <p>Price: ₹40</p>
-             <button class="order-btn" data-name="Veg Manchria" data-price="₹40">Add to Cart</button>
-            </div>
-            <div class="food-item">
-                <!--Veg Noodles-->
-                <img src="Food-itemImages\VegNoodles.jpg" alt="Veg Noodles image">
-                <h3>Veg Noodles</h3>
-                <p>Price: ₹40</p>
-                <button class="order-btn" data-name="Veg Noodles" data-price="₹40">Add to Cart</button>
-             </div>
-             <div class="food-item">
-                <!--Veg Fried Rice-->
-                <img src="Food-itemImages\VegFriedRice.webp" alt="Veg Fried image">
-                <h3>Veg Fried Rice</h3>
-                <p>Price: ₹40</p>
-                <button class="order-btn" data-name="Veg Fried Rice" data-price="₹40">Add to Cart</button>
-             </div>
-             <div class="food-item">
-                <!--Veg Parota-->
-                <img src="Food-itemImages\VegParota.webp" alt="Veg Parota image">
-                <h3>Veg Parota</h3>
-                <p>Price: ₹25</p>
-                <button class="order-btn" data-name="Veg Parota" data-price="₹25">Add to Cart</button>
-             </div>
-             <div class="food-item">
-                <!--Puri-->
-                <img src="Food-itemImages\Puri.webp" alt="Puri image">
-                <h3>Puri</h3>
-                <p>Price: ₹25</p>
-                <button class="order-btn" data-name="Puri" data-price="₹25">Add to Cart</button>
-             </div>
-         </div>
+    </div>
 
 
-         <div class="cart-section">
-          <h2>🛒 Your food cart</h2>
-          <div id="cart">
-            <p class="empty-class">Your cart is empty.</p>
-          </div>
+    <h2>Output Console</h2>
+
+    <pre id="output">Your output will appear here...</pre>
+
+</section>
+
+    
+<section id="college-canteen">
+<h1>Campus Canteen</h1>
+<p>Order your favourite food!</p>
+    <h2>Our Menu</h2>
+    <div class="menu" id="menu">
+    <!--Masala Dosa-->
+    <div class="food-item">
+        <img src="Food-itemImages\MasalaDosa.jpg" alt="Masala-dosa image">
+        <h3>Masala Dosa</h3>
+        <p>Price: ₹30</p>
+        <button class="order-btn" data-id="1" data-name="Masala Dosa" data-price="30">Add to Cart</button>
+    </div>
+    <div class="food-item">
+        <!--Veg Manchuria-->
+        <img src="Food-itemImages\VegManchuria.avif" alt="Veg Manchuria image">
+        <h3>Veg Manchuria</h3>
+        <p>Price: ₹40</p>
+        <button class="order-btn" data-id="2" data-name="Veg Manchria" data-price="40">Add to Cart</button>
+    </div>
+    <div class="food-item">
+        <!--Veg Noodles-->
+        <img src="Food-itemImages\VegNoodles.jpg" alt="Veg Noodles image">
+        <h3>Veg Noodles</h3>
+        <p>Price: ₹40</p>
+        <button class="order-btn" data-id="3" data-name="Veg Noodles" data-price="40">Add to Cart</button>
+        </div>
+        <div class="food-item">
+        <!--Veg Fried Rice-->
+        <img src="Food-itemImages\VegFriedRice.webp" alt="Veg Fried image">
+        <h3>Veg Fried Rice</h3>
+        <p>Price: ₹40</p>
+        <button class="order-btn" data-id="4" data-name="Veg Fried Rice" data-price="40">Add to Cart</button>
+        </div>
+        <div class="food-item">
+        <!--Veg Parota-->
+        <img src="Food-itemImages\VegParota.webp" alt="Veg Parota image">
+        <h3>Veg Parota</h3>
+        <p>Price: ₹25</p>
+        <button class="order-btn" data-id="5" data-name="Veg Parota" data-price="25">Add to Cart</button>
+        </div>
+        <div class="food-item">
+        <!--Puri-->
+        <img src="Food-itemImages\Puri.webp" alt="Puri image">
+        <h3>Puri</h3>
+        <p>Price: ₹25</p>
+        <button class="order-btn" data-id="6" data-name="Puri" data-price="25">Add to Cart</button>
+        </div>
+    </div>
+
+
+    <div class="cart-section">
+    <h2>🛒 Your food cart</h2>
+    <div id="cart">
+    <p class="empty-class">Your cart is empty.</p>
+    </div>
+    </div>
 
 
 
-         </div>
-        </section>
+<div id="bill">
+    <h2>Bill Summary</h2>
+    <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+    <p>GST (5%): ₹<span id="gst">0.00</span></p>
+    <p>Discount (10%): ₹<span id="discount">0.00</span></p>
+    <h3>Final Amount: ₹<span id="final-total">0.00</span></h3>
+</div>
+<button id="orderBtn">Place Order</button>
+<p id="orderMessage"></p>
 
-    </main>
+</section>
+
+</main>
+<script src="cart.js"></script>
+<script src="script.js"></script>
 
 
 </body>
-
 </html>
