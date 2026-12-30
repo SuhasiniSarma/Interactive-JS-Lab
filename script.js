@@ -83,7 +83,7 @@ displayCart();
 
 
 
-
+//TypeWriter.js
 let typewriter=new Typewriter('#typewriterJS', {
   loop:true,
   delay:50,
@@ -105,14 +105,45 @@ typewriter
   .start();
 
 
-console.log(typeof vanillaTilt);
-vanillaTilt.init(
-    document.querySelectorAll(".food-item"),
-    {
-     max:5,
-     speed:500,
-     glare:true,
-    "max-glare":0.3,
 
+
+//Anime.js
+console.log("Script started");
+console.log("Anime.js:", typeof anime);
+let items = document.querySelectorAll(".food-item");
+console.log("Food items found:", items.length);
+
+anime({
+    targets: items,
+    opacity: [0, 1],
+    translateY: [40, 0],
+    duration: 1000,
+    delay: anime.stagger(200),
+    easing: "easeOutQuad"
+});
+
+
+
+particlesJS("particles-js", {
+particles: {
+    number: {
+        value: 80
+    },
+    color: {
+        value: "#8b3a24"
+    },
+    shape: {
+        type: "circle"
+    },
+    opacity: {
+        value: 0.5
+    },
+    size: {
+        value: 3
+    },
+    move: {
+        enable: true,
+        speed: 1
     }
-  )
+}
+});
