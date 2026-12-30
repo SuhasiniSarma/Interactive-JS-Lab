@@ -58,10 +58,11 @@
     padding: 10px 20px;
     border-radius: 6px;
     cursor: pointer;
+    transition: background-color 0.3s;
 }
 
 .order-btn:hover, #orderBtn:hover {
-    background: #a84720;
+    background: #3ece22;
 }
 
 
