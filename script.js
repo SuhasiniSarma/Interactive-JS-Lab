@@ -80,3 +80,39 @@ displayCart();
 }
 }
 };
+
+
+
+
+let typewriter=new Typewriter('#typewriterJS', {
+  loop:true,
+  delay:50,
+});
+
+typewriter
+  .typeString("Welcome to RGUKT Canteen!!")
+  .pauseFor(1500)
+  .deleteAll()
+  .typeString("Where you can feel the fresh aroma of the food")
+  .pauseFor(1500)
+  .deleteAll()
+  .typeString("Taste the aroma")
+  .pauseFor(1500)
+  .deleteAll()
+  .typeString("Eat delicious food!!!!")
+  .pauseFor(1500)
+  .deleteAll()
+  .start();
+
+
+console.log(typeof vanillaTilt);
+vanillaTilt.init(
+    document.querySelectorAll(".food-item"),
+    {
+     max:5,
+     speed:500,
+     glare:true,
+    "max-glare":0.3,
+
+    }
+  )

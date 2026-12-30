@@ -8,6 +8,7 @@
 
     <title>JavaScript Learning Lab</title>
 
+    <script src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -364,45 +365,45 @@ console.log(name);
 
 <section id="college-canteen">
 <h1>Campus Canteen</h1>
-<p>Order your favourite food!</p>
+<h3 id="typewriterJS"></h3>
     <h2>Our Menu</h2>
     <div class="menu" id="menu">
     <!--Masala Dosa-->
-    <div class="food-item">
+    <div class="food-item" data-tilt>
         <img src="Food-itemImages\MasalaDosa.jpg" alt="Masala-dosa image">
         <h3>Masala Dosa</h3>
         <p>Price: ₹30</p>
         <button class="order-btn" data-id="1" data-name="Masala Dosa" data-price="30">Add to Cart</button>
     </div>
-    <div class="food-item">
+    <div class="food-item" data-tilt>
         <!--Veg Manchuria-->
         <img src="Food-itemImages\VegManchuria.avif" alt="Veg Manchuria image">
         <h3>Veg Manchuria</h3>
         <p>Price: ₹40</p>
         <button class="order-btn" data-id="2" data-name="Veg Manchria" data-price="40">Add to Cart</button>
     </div>
-    <div class="food-item">
+    <div class="food-item" data-tilt>
         <!--Veg Noodles-->
         <img src="Food-itemImages\VegNoodles.jpg" alt="Veg Noodles image">
         <h3>Veg Noodles</h3>
         <p>Price: ₹40</p>
         <button class="order-btn" data-id="3" data-name="Veg Noodles" data-price="40">Add to Cart</button>
         </div>
-        <div class="food-item">
+        <div class="food-item" data-tilt>
         <!--Veg Fried Rice-->
         <img src="Food-itemImages\VegFriedRice.webp" alt="Veg Fried image">
         <h3>Veg Fried Rice</h3>
         <p>Price: ₹40</p>
         <button class="order-btn" data-id="4" data-name="Veg Fried Rice" data-price="40">Add to Cart</button>
         </div>
-        <div class="food-item">
+        <div class="food-item" data-tilt>
         <!--Veg Parota-->
         <img src="Food-itemImages\VegParota.webp" alt="Veg Parota image">
         <h3>Veg Parota</h3>
         <p>Price: ₹25</p>
         <button class="order-btn" data-id="5" data-name="Veg Parota" data-price="25">Add to Cart</button>
         </div>
-        <div class="food-item">
+        <div class="food-item" data-tilt>
         <!--Puri-->
         <img src="Food-itemImages\Puri.webp" alt="Puri image">
         <h3>Puri</h3>
@@ -435,7 +436,7 @@ console.log(name);
 
 </main>
 <script src="cart.js"></script>
-<script src="script.js"></script>
+<script src="./script.js"></script>
 
 
 </body>
